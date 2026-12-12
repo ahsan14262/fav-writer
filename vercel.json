@@ -8,8 +8,8 @@
     "server": {
       "root": "server",
       "framework": "vite",
-      "installCommand": "npm install --include=dev",
-      "buildCommand": "NODE_OPTIONS=--max-old-space-size=4096 npx vite build --outDir dist --sourcemap false"
+      "installCommand": "echo 'skip install'",
+      "buildCommand": "mkdir -p dist && cp -r ../dist/* dist/"
     }
   },
   "rewrites": [
