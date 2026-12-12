@@ -3,11 +3,11 @@
   "services": {
     "client": {
       "root": "client",
-      "framework": "express"
+      "framework": "vite"
     },
     "server": {
       "root": "server",
-      "framework": "vite"
+      "framework": "express"
     }
   },
   "rewrites": [
