@@ -9,7 +9,7 @@
       "root": "server",
       "framework": "vite",
       "installCommand": "npm install --include=dev",
-      "buildCommand": "NODE_OPTIONS=--max-old-space-size=4096 npx vite build --outDir dist --sourcemap false --reportCompressedSize false"
+      "buildCommand": "NODE_OPTIONS=--max-old-space-size=4096 npx vite build --outDir dist --sourcemap false"
     }
   },
   "rewrites": [
