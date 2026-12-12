@@ -1,26 +1,27 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "$schema": "https://vercel.sh",
   "services": {
     "client": {
       "root": "client",
-      "framework": "vite"
+      "framework": "express"
     },
     "server": {
       "root": "server",
-      "framework": "express"
+      "framework": "vite",
+      "installCommand": "npm install --include=dev"
     }
   },
   "rewrites": [
     {
       "source": "/api/(.*)",
       "destination": {
-        "service": "server"
+        "service": "client"
       }
     },
     {
       "source": "/(.*)",
       "destination": {
-        "service": "client"
+        "service": "server"
       }
     }
   ]
